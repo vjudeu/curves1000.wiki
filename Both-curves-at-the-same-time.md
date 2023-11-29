@@ -30,6 +30,6 @@ while not is_on_curve or not is_on_curve2:
     print(is_on_curve,hex(x),hex(y))
     print(is_on_curve2,hex(x2),hex(y2))
     if not is_on_curve or not is_on_curve2:
-        x+=2^160
-        x2+=2^160
+        x+=1
+        x2+=1
 ```
