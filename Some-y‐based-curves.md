@@ -5,7 +5,7 @@ K=GF(p)
 a=K(0)
 b=K(7)
 E=EllipticCurve(K,(a,b))
-G=E(0x1fe1e5ef3fceb5c135ab7741333ce5a6e80d68167653f6b2b24bcbcfaaaff507,0x1)
+G=E(0x146d3b65add9f54ccca28533c88e2cbc63f7443e1658783ab41f8ef97c2a10b5,0x1)
 h=1
 E.set_order(0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141*h)
 d=1
