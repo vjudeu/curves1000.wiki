@@ -1,8 +1,8 @@
 ```
-index=previous_prime((2^256-2^32)//6)
+index=next_prime((2^256-2^32)//6)
 p=6*index+1
 while not is_prime(p) or ((p%4 != 3) and (p%8 != 5)):
-    index=previous_prime(index)
+    index=next_prime(index)
     p=6*index+1
 is_running=True
 while is_running:
@@ -22,10 +22,10 @@ while is_running:
             b_value+=2
     if not is_prime(n):
         print("failed: p="+hex(p)+", index="+hex(index))
-        index=previous_prime(index)
+        index=next_prime(index)
         p=6*index+1
         while not is_prime(p) or ((p%4 != 3) and (p%8 != 5)):
-            index=previous_prime(index)
+            index=next_prime(index)
             p=6*index+1
 ```
 Strongest example so far:
