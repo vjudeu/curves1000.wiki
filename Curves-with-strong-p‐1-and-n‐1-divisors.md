@@ -39,3 +39,30 @@ Factors:
 p-1 = 2 * 3 * 19298681539552699237261830834781317975544997444273427339909597334652045406703
 n-1 = 2 * 3 * 19298681539552699237261830834781317975505046236074564924957172105089547131401
 ```
+160-bit example:
+```
+p=0xfffffffffffffffffffffffffffffffffffbdf2b
+P=GF(p)
+aP=P(0x0)
+bP=P(0x3)
+curve=EllipticCurve(P,(aP,bP))
+n=curve.order()
+print(hex(n))
+print(factor(n-1))
+
+p=0x100000000000000000000aa2cbd03a810debcf3b3
+P=GF(p)
+aP=P(0x0)
+bP=P(0x3)
+curve=EllipticCurve(P,(aP,bP))
+n=curve.order()
+print(hex(n))
+print(factor(n-1))
+```
+Output:
+```
+0x100000000000000000000aa2cbd03a810debcf3b3
+2 * 3 * 243583606221817153033947606057310293537891253747
+0xfffffffffffffffffffffffffffffffffffbdf2b
+2 * 3 * 243583606221817153033947472119380503275988712071
+```
