@@ -44,3 +44,22 @@ while counter<10:
     d6=P3[0]
     counter+=1
 ```
+
+Note: https://docs.rs/ark-secq256k1/latest/ark_secq256k1/
+
+This is the proper generator for secq256k1:
+
+```
+p=0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141
+K=GF(p)
+a=K(0)
+b=K(7)
+E=EllipticCurve(K,(a,b))
+G=E(0x76c39f5585cb160eb6b06c87a2ce32e23134e45a097781a6a24288e37702eda6,0x3ffc646c7b2918b5dc2d265a8e82a7f7d18983d26e8dc055a4120ddad952677f)
+h=1
+E.set_order(0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f*h)
+d=0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe18
+P=d*G
+print(hex(d))
+print(hex(P[0]),hex(P[1]))
+```
